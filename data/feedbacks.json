@@ -1,0 +1,20 @@
+[
+  {
+    "id": "feed-1",
+    "author": "Hirwa Christian",
+    "role": "Senior Project Lead at Kigali Innovators Node",
+    "rating": 5,
+    "comment": "Fabrice completed our web system transformation inside a single sprint. His attention to detail in adding clean theme transitions and optimizing navigation counts is incredible. A stellar young developer with unmatched learning capability!",
+    "createdAt": "2026-06-15T06:14:26.168Z",
+    "approved": true
+  },
+  {
+    "id": "feed-2",
+    "author": "Mutesi Queen",
+    "role": "Academy Director at Dollar.rw Academy",
+    "rating": 5,
+    "comment": "Fabrice's ability to blend educational video editing with clean financial charting software has driven massive interest to our local trading group. He makes complex setups remarkably intuitive to digest.",
+    "createdAt": "2026-06-15T06:14:26.170Z",
+    "approved": true
+  }
+]

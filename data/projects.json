@@ -1,0 +1,65 @@
+[
+  {
+    "id": "proj-1",
+    "title": "ApexSecure Cryptic Gateway",
+    "description": "A secure systems reverse-proxy with built-in rate-limit protocols and JWT token auditing.",
+    "longDescription": "A specialized middleware gateway validating access credentials in sub-milliseconds. It maps client parameters safely, rejects malformed payloads, and acts as the perfect perimeter barrier against distributed security attacks.",
+    "status": "Completed",
+    "completionDate": "May 2026",
+    "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&q=80&w=600&h=400",
+    "tags": [
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "Sec-Headers"
+    ],
+    "githubUrl": "https://github.com/heisfabrice/apexsecure-gateway",
+    "demoUrl": "https://apexsecure-preview.io",
+    "features": [
+      "Rigid cryptographic token inspections",
+      "Dynamic IP tracking to prevent DDoS bursts",
+      "Secure custom logging to prevent secret leaks"
+    ]
+  },
+  {
+    "id": "proj-2",
+    "title": "Dollar.rw Candlestick Parser",
+    "description": "An automated charting visualizer parsing active market liquidity pools in real-time.",
+    "longDescription": "Designed for modern Forex traders, this utility aggregates price feeds, exposes significant candlestick imbalances, and supports secure local session configurations with optimized browser loading speeds.",
+    "status": "Completed",
+    "completionDate": "April 2026",
+    "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&q=80&w=600&h=400",
+    "tags": [
+      "React 19",
+      "Tailwind CSS",
+      "Recharts",
+      "Interactive Canvas"
+    ],
+    "githubUrl": "https://github.com/heisfabrice/candle-parser",
+    "features": [
+      "Real-time visual chart drawing engine",
+      "Calculated risk allocation guides based on custom balance inputs",
+      "Interactive multi-factor timeline comparisons"
+    ]
+  },
+  {
+    "id": "proj-3",
+    "title": "APPEC Student Administration Engine",
+    "description": "An administrative relational dashboard platform mapped to automate grade submissions and attendance.",
+    "longDescription": "A fully functional SaaS database hub created to streamline academic metrics. It supports role-based permissions, automated transcript builds, and secure local credential checks using custom bcrypt structures.",
+    "status": "Pending",
+    "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&q=80&w=600&h=400",
+    "tags": [
+      "Mongoose Nodes",
+      "Express backend",
+      "TypeScript",
+      "Tailwind UI"
+    ],
+    "githubUrl": "https://github.com/heisfabrice/appec-hub",
+    "features": [
+      "Multi-tenant teacher and student dashboard layouts",
+      "Optimized query states returning indices under 45ms",
+      "Automated CSV grade imports"
+    ]
+  }
+]
